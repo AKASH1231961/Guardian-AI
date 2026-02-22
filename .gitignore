@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.pt
+*.jpg
+*.png
+dashboard_state.json
